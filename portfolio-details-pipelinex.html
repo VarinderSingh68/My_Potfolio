@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PipelineX — CI/CD Pipeline Visualizer for Android — Varinder Singh</title>
+  <meta name="description" content="PipelineX is a native Android CI/CD pipeline visualizer built with Kotlin and Jetpack Compose: GitHub OAuth device flow, repository sync, interactive job and step diagrams, pipeline history, and on-device failure alerts.">
+  <meta name="author" content="Varinder Singh">
+  <meta name="theme-color" content="#090c13">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Varinder Singh">
+  <meta property="og:title" content="PipelineX — CI/CD Pipeline Visualizer for Android — Varinder Singh">
+  <meta property="og:description" content="PipelineX is a native Android CI/CD pipeline visualizer built with Kotlin and Jetpack Compose: GitHub OAuth device flow, repository sync, interactive job and step diagrams, pipeline history, and on-device failure alerts.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-glow" aria-hidden="true"></div>
+  <div class="page-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Varinder Singh — home">
+        <span class="brand-mark" aria-hidden="true">VS</span>
+        <span><span class="brand-name">Varinder Singh</span><span class="brand-role">Full-stack developer</span></span>
+      </a>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="portfolio.html" aria-current="page">Work</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:varindersinghofficial338@gmail.com?subject=Hello%20Varinder" class="btn btn-primary nav-mobile-cta"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> Email me</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="https://github.com/VarinderSingh68" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <a class="btn btn-primary btn-sm header-cta" href="contact.html">Let&rsquo;s talk <svg class="icon icon-shift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <span class="i-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></span><span class="i-close" style="display:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="container">
+        <nav class="breadcrumb reveal" aria-label="Breadcrumb"><a href="portfolio.html">Work</a><span class="sep">/</span><a href="portfolio.html#mobile">Mobile applications</a><span class="sep">/</span><span>PipelineX</span></nav>
+        <div class="badges reveal">
+          <span class="badge badge-mobile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg> Mobile application</span>
+          <span class="badge">Android &middot; Kotlin &middot; Compose</span>
+          <span class="badge">GitHub Actions</span>
+          <span class="badge badge-live"><span class="dot"></span> Live demo &amp; APK</span>
+        </div>
+        <h1 class="reveal reveal-d1">PipelineX &mdash; CI/CD Pipeline Visualizer for Android</h1>
+        <p class="lead reveal reveal-d2">A native Android app built with Kotlin and Jetpack Compose that turns GitHub Actions workflow runs into a mobile dashboard, interactive job &amp; step breakdown, repository history, and on-device failure alerts &mdash; paired with a full interactive browser demo and downloadable 1.7&nbsp;MB release APK.</p>
+        <dl class="case-meta reveal reveal-d3">
+          <div><dt>Role</dt><dd>Mobile UI design &amp; Android engineering</dd></div>
+          <div><dt>Platform</dt><dd>Android 8.0+ (Kotlin &amp; Jetpack Compose) + Interactive Web Demo</dd></div>
+          <div><dt>Stack</dt><dd>Kotlin, Jetpack Compose, GitHub OAuth Device Flow, GitHub Actions API</dd></div>
+          <div><dt>Links</dt><dd><a href="https://pipelinex-demo-9hfpy7.freebuff.site" target="_blank" rel="noopener">Try browser demo <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a> &middot; <a href="https://pipelinex-demo-9hfpy7.freebuff.site/downloads/pipelinex.apk" download>Download APK <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg></a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-cover">
+      <div class="container reveal">
+        <div class="phones-pair" style="padding: 18px 0;">
+          <div class="phone-mockup secondary">
+            <button type="button" data-lightbox="assets/img/work/pipelinex-repos.jpg" data-caption="PipelineX — Synced GitHub Repositories &amp; Search" aria-label="Enlarge: Synced GitHub Repositories &amp; Search">
+              <img src="assets/img/work/pipelinex-repos.jpg" alt="PipelineX — Repositories list showing 19 synced GitHub repositories and search" width="460" height="1024" loading="eager" decoding="async">
+            </button>
+          </div>
+          <div class="phone-mockup primary">
+            <button type="button" data-lightbox="assets/img/work/pipelinex-history.jpg" data-caption="PipelineX — Pipeline History &amp; Run Status" aria-label="Enlarge: Pipeline History &amp; Run Status">
+              <img src="assets/img/work/pipelinex-history.jpg" alt="PipelineX — Pipeline History showing workflow runs, durations and Success or Failed badges" width="460" height="1024" loading="eager" decoding="async">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-top:0;padding-top:64px">
+      <div class="container case-layout">
+        <div class="prose">
+          <h2 class="reveal">Overview</h2>
+          <div class="reveal">
+            <p><strong>PipelineX</strong> is a native Android application built with <strong>Kotlin and Jetpack Compose</strong> (supporting Android 8.0 and newer) designed for checking CI/CD health from a phone without fighting desktop web tables. Once signed in, it syncs your GitHub repositories and turns GitHub Actions workflow runs into clean status metrics, filterable run history, stage breakdowns, and failure alerts.</p>
+            <p>Authentication uses <strong>GitHub&rsquo;s OAuth Device Flow</strong> (<code>read:user</code>, <code>user:email</code>, and <code>repo</code> scopes), so there are no passwords stored and no OAuth client secret compiled into the Android binary. Connected repositories sync straight onto the device &mdash; as seen in the mobile screenshots showing 19 real GitHub repositories and their Actions run history.</p>
+            <p>Inside each run, developers can inspect job stages and step-by-step durations, check historical duration trends, or trigger a workflow re-run. For security and privacy, PipelineX never downloads runner logs or build artifacts onto the phone &mdash; instead, it deep-links directly to the authenticated run on GitHub when raw logs or artifacts are needed, while raising <strong>on-device failure alerts</strong> whenever a workflow fails.</p>
+            <p>To make evaluation effortless from any laptop or phone, an <strong>interactive browser demo</strong> runs all six sections (Dashboard, Pipelines, Repositories, History, Alerts, and Integrations) on sample data at the portfolio demo URL, alongside the signed <strong>1.7&nbsp;MB Android release APK</strong> ready to install.</p>
+          </div>
+
+          <h2 class="reveal">What I built</h2>
+          <div class="feature-grid reveal">
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span>
+              <h3>Six-Tab Jetpack Compose UI</h3>
+              <p>Dark Material interface structured across Dashboard, Pipelines, Repositories, History, Alerts, and Integrations &amp; Settings with smooth navigation and clear status hierarchy.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <h3>Passwordless GitHub Device Flow</h3>
+              <p>One-tap sign-in via GitHub&rsquo;s OAuth Device Flow using <code>read:user</code>, <code>user:email</code>, and <code>repo</code> scopes &mdash; keeping credentials off the user&rsquo;s keyboard and secrets out of the APK.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>
+              <h3>Synced Repositories &amp; Search</h3>
+              <p>Pulls connected GitHub repositories with branch and run counts, instant repository search, manual refresh, and tap-to-filter across the dashboard and history.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+              <h3>Pipeline Stages &amp; Duration Trends</h3>
+              <p>Interactive job stage diagram with expandable step timings, completion summaries, duration trend charts across completed runs, and direct workflow re-runs.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+              <h3>Filterable Pipeline History</h3>
+              <p>Chronological run ledger across all synced repositories with repository dropdown filtering, branch tags, run numbers, execution durations, timestamps, and status pills.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+              <h3>On-Device Failure Alerts</h3>
+              <p>Tracks failed workflow runs in an unread alert feed with relative timestamps, branch and commit cues, a Mark All Read action, and local device notification toggles.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+              <h3>Privacy-First Logs &amp; Artifacts</h3>
+              <p>Keeps runner logs and build artifacts on GitHub instead of downloading sensitive outputs to the phone, linking straight to the live GitHub run page when needed.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></span>
+              <h3>Browser Demo &amp; Signed Release APK</h3>
+              <p>Includes a full interactive web demo running all six mobile screens on sample runs, plus a signed 1.7&nbsp;MB Android release APK with a published SHA-256 checksum.</p>
+            </div>
+          </div>
+
+          <h2 class="reveal">What this project shows</h2>
+          <ul class="check-list reveal">
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span><strong>Native Kotlin &amp; Jetpack Compose architecture:</strong> Responsive dark-mode mobile screens with consistent state management across dashboard metrics, search, filters, and badge counts.</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span><strong>Secret-free mobile authentication:</strong> Uses GitHub&rsquo;s OAuth Device Flow so the distributed APK contains zero embedded client secrets while respecting fine-grained GitHub scopes.</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span><strong>Developer-centric CI/CD UX:</strong> Surfaces failed runs, branch context, duration trends, and repo filters in seconds instead of forcing mobile developers through desktop web tables.</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span><strong>Honest, verifiable product delivery:</strong> Clearly distinguishes active on-device alerts from unimplemented Email/Slack channels, and ships both a zero-install web demo and a compact 1.7&nbsp;MB signed APK.</span></li>
+          </ul>
+
+          <h2 class="reveal">Mobile screenshots</h2>
+          <div class="gallery-phones gallery-phones-2">
+            <figure class="phone-card reveal">
+              <button type="button" data-lightbox="assets/img/work/pipelinex-history.jpg" data-caption="Pipeline History: chronological GitHub Actions runs across synced repositories with durations, timestamps, status pills and repo filter" aria-label="Enlarge: Pipeline History">
+                <div class="phone-frame">
+                  <img src="assets/img/work/pipelinex-history.jpg" alt="PipelineX — Pipeline History screen showing workflow runs across repositories" width="460" height="1024" loading="lazy" decoding="async">
+                </div>
+              </button>
+              <figcaption>Pipeline History: run statuses, durations, timestamps &amp; repo filter</figcaption>
+            </figure>
+            <figure class="phone-card reveal reveal-d1">
+              <button type="button" data-lightbox="assets/img/work/pipelinex-repos.jpg" data-caption="Repositories: 19 synced GitHub repositories with live search, refresh action, branch info and run counts" aria-label="Enlarge: Repositories">
+                <div class="phone-frame">
+                  <img src="assets/img/work/pipelinex-repos.jpg" alt="PipelineX — Repositories screen with 19 synced repositories and search bar" width="460" height="1024" loading="lazy" decoding="async">
+                </div>
+              </button>
+              <figcaption>Repositories: 19 synced GitHub repos with search &amp; run counts</figcaption>
+            </figure>
+            <figure class="phone-card reveal">
+              <button type="button" data-lightbox="assets/img/work/pipelinex-alerts.jpg" data-caption="Alerts &amp; Notifications: failed workflow run alerts with relative timestamps, branch tags, badge counter and Mark All Read" aria-label="Enlarge: Alerts &amp; Notifications">
+                <div class="phone-frame">
+                  <img src="assets/img/work/pipelinex-alerts.jpg" alt="PipelineX — Alerts &amp; Notifications screen showing failed workflow alerts" width="460" height="1024" loading="lazy" decoding="async">
+                </div>
+              </button>
+              <figcaption>Alerts &amp; Notifications: failed workflow feed with Mark All Read</figcaption>
+            </figure>
+            <figure class="phone-card reveal reveal-d1">
+              <button type="button" data-lightbox="assets/img/work/pipelinex-integrations.jpg" data-caption="Integrations &amp; Settings: connected GitHub account (@VarinderSingh68), synced repository count and on-device failure alert preferences" aria-label="Enlarge: Integrations &amp; Settings">
+                <div class="phone-frame">
+                  <img src="assets/img/work/pipelinex-integrations.jpg" alt="PipelineX — Integrations &amp; Settings screen with GitHub connection and notification toggles" width="460" height="1024" loading="lazy" decoding="async">
+                </div>
+              </button>
+              <figcaption>Integrations &amp; Settings: GitHub account &amp; notification preferences</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <aside class="aside">
+          <div class="aside-card">
+            <h3>At a glance</h3>
+            <dl>
+              <div><dt>Platform</dt><dd>Android 8.0+ &amp; Interactive Web Demo</dd></div>
+              <div><dt>Mobile Tech</dt><dd>Kotlin, Jetpack Compose</dd></div>
+              <div><dt>Authentication</dt><dd>GitHub OAuth Device Flow</dd></div>
+              <div><dt>CI/CD Source</dt><dd>GitHub Actions API</dd></div>
+              <div><dt>Notifications</dt><dd>On-device failure alerts</dd></div>
+              <div><dt>Release Build</dt><dd>Signed APK (1.7&nbsp;MB)</dd></div>
+            </dl>
+          </div>
+          <div class="aside-card is-purple">
+            <h3>Try it or install it</h3>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
+              <a class="btn btn-primary" href="https://pipelinex-demo-9hfpy7.freebuff.site" target="_blank" rel="noopener">Open browser demo <svg class="icon icon-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              <a class="btn btn-ghost" href="https://pipelinex-demo-9hfpy7.freebuff.site/downloads/pipelinex.apk" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg> Download Android APK</a>
+            </div>
+            <p class="fine">The browser demo runs all six mobile views on sample data so you can inspect the full flow immediately. Android 8.0+ users can download the 1.7&nbsp;MB signed APK and sign in with GitHub&rsquo;s device flow.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-tight" style="padding-top:0">
+      <div class="container">
+        <a class="next-project reveal" href="portfolio-details-placement-lms.html">
+          <div><span>Next project</span><strong>GJIMT Placement LMS — college placement portal</strong></div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <section class="footer-cta">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta-inner">
+            <div>
+              <span class="eyebrow">Open to work</span>
+              <h2>Hiring an intern, or need a site that runs your business?</h2>
+              <p>I&rsquo;m available for internships, entry-level roles and freelance projects. Tell me what you&rsquo;re building &mdash; I reply within 24&ndash;48 hours.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-lg" href="mailto:varindersinghofficial338@gmail.com?subject=Hello%20Varinder"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> Email me</a>
+              <a class="btn btn-ghost btn-lg" href="assets/Varinder-Singh-Resume.pdf" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg> Resume</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Varinder Singh &middot; Designed and hand-coded in HTML, CSS &amp; JavaScript.</span>
+        <div class="footer-links">
+          <a href="portfolio.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+          <span class="footer-social">
+            <a class="icon-btn" href="https://github.com/VarinderSingh68" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            <a class="icon-btn" href="mailto:varindersinghofficial338@gmail.com?subject=Hello%20Varinder" aria-label="Email Varinder"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
