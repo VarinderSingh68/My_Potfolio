@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gold Mentor — XAU/USD Analysis PWA &amp; FastAPI Backend — Varinder Singh</title>
+  <meta name="description" content="Gold Mentor is a gold-only (XAU/USD) quantitative chart analysis PWA built with Next.js, React and Tailwind CSS, backed by a FastAPI Python REST API with zero-look-ahead rule auditing, cost modeling, trade plans and an R-multiple journal.">
+  <meta name="author" content="Varinder Singh">
+  <meta name="theme-color" content="#090c13">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Varinder Singh">
+  <meta property="og:title" content="Gold Mentor — XAU/USD Analysis PWA &amp; FastAPI Backend — Varinder Singh">
+  <meta property="og:description" content="Gold Mentor is a gold-only (XAU/USD) quantitative chart analysis PWA built with Next.js, React and Tailwind CSS, backed by a FastAPI Python REST API with zero-look-ahead rule auditing, cost modeling, trade plans and an R-multiple journal.">
+  <meta property="og:image" content="assets/img/work/gold-mentor-1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-glow" aria-hidden="true"></div>
+  <div class="page-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Varinder Singh — home">
+        <span class="brand-mark" aria-hidden="true">VS</span>
+        <span><span class="brand-name">Varinder Singh</span><span class="brand-role">Full-stack developer</span></span>
+      </a>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="portfolio.html" aria-current="page">Work</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:varindersinghofficial338@gmail.com?subject=Hello%20Varinder" class="btn btn-primary nav-mobile-cta"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> Email me</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="https://github.com/VarinderSingh68" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <a class="btn btn-primary btn-sm header-cta" href="contact.html">Let&rsquo;s talk <svg class="icon icon-shift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <span class="i-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></span><span class="i-close" style="display:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="container">
+        <nav class="breadcrumb reveal" aria-label="Breadcrumb"><a href="portfolio.html">Work</a><span class="sep">/</span><a href="portfolio.html#learning">Learning projects</a><span class="sep">/</span><span>Gold Mentor</span></nav>
+        <div class="badges reveal"><span class="badge badge-accent"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg> Learning project</span><span class="badge">XAU/USD Analytics &amp; API</span><span class="badge badge-live"><span class="dot"></span> Live app &amp; API</span></div>
+        <h1 class="reveal reveal-d1">Gold Mentor &mdash; XAU/USD Analysis PWA &amp; FastAPI Backend</h1>
+        <p class="lead reveal reveal-d2">A gold-only (<code>XAU/USD</code>) quantitative chart analysis desk, rule backtest auditor, trade planner and R-multiple journal &mdash; pairing an installable Next.js PWA frontend with a documented FastAPI Python backend deployed on Vercel.</p>
+        <dl class="case-meta reveal reveal-d3">
+          <div><dt>Role</dt><dd>UI design &amp; full-stack engineering</dd></div>
+          <div><dt>Type</dt><dd>Learning project &middot; Next.js PWA + FastAPI</dd></div>
+          <div><dt>Stack</dt><dd>Next.js, React, Tailwind CSS, FastAPI (Python), Pydantic, Vercel</dd></div>
+          <div><dt>Links</dt><dd><a href="https://gold-mentor.vercel.app" target="_blank" rel="noopener">Live app <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a> &middot; <a href="https://gold-mentor-api.vercel.app/docs" target="_blank" rel="noopener">API docs <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-cover">
+      <div class="container reveal">
+        <button type="button" data-lightbox="assets/img/work/gold-mentor-1.png" data-caption="Gold Mentor landing hero — Read gold with numbers, not predictions" aria-label="Enlarge: Gold Mentor landing hero" style="display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in"><div class="frame "><div class="frame-bar"><span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-url">gold-mentor.vercel.app</span></div><div class="frame-img"><img src="assets/img/work/gold-mentor-1.png" alt="Gold Mentor — XAU/USD landing hero with timeframe pills and core methodology cards" width="1024" height="640" loading="eager" decoding="async"></div></div></button>
+      </div>
+    </section>
+
+    <section class="section" style="border-top:0;padding-top:64px">
+      <div class="container case-layout">
+        <div class="prose">
+          <h2 class="reveal">Overview</h2>
+          <div class="reveal">
+            <p>Most trading tools promise predictive signals without showing the underlying rules, sample size, or transaction costs. <strong>Gold Mentor</strong> takes the opposite approach: a dedicated <strong>XAU/USD-only</strong> analysis workspace built to audit trading setups with deterministic math rather than guesswork.</p>
+            <p>The frontend is built with <strong>Next.js (App Router), React, and Tailwind CSS</strong> as an installable Progressive Web App (<code>manifest.webmanifest</code> with <code>4h</code> and <code>1D</code> chart shortcuts and offline reading support). It connects over <code>HTTPBearer</code> token authentication (via Google OAuth) to a separate <strong>FastAPI (Python)</strong> REST service at <code>gold-mentor-api.vercel.app</code> backed by a relational database and cron-triggered ingestion and backtest jobs.</p>
+            <p>Every level, breakout, candle pattern, stop, target, and statistic is computed in code from stored COMEX gold futures (<code>GC=F</code>) OHLCV bars across <code>15m</code>, <code>30m</code>, <code>4h</code>, and <code>1D</code> timeframes. No future bars are ever inspected, swing points wait for confirmation, and setups only qualify once a rule clears <code>30+</code> trades with positive expectancy in at least 2 of 3 periods after factoring in realistic spread, slippage, and overnight rollover costs.</p>
+          </div>
+
+          <h2 class="reveal">What I built</h2>
+          <div class="feature-grid reveal">
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+              <h3>XAU/USD Multi-Timeframe Analysis</h3>
+              <p>Serves stored OHLCV bars (<code>/api/bars</code>) and rule-computed support/resistance levels, breakouts and candle patterns (<code>/api/analysis</code>) across <code>15m</code>, <code>30m</code>, <code>4h</code> and <code>1D</code> charts.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <h3>Zero-Look-Ahead Rule Audit</h3>
+              <p>Enforces strict closed-bar processing and confirmed swing points, exposing rule definitions (<code>/api/rules</code>) and historical simulated results (<code>/api/results</code>) with full date ranges and sample counts.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V7"/><path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8"/><circle cx="12" cy="12" r="10"/></svg></span>
+              <h3>Realistic Cost &amp; Expectancy Model</h3>
+              <p>Factors <code>$0.30</code> spread, <code>$0.05</code> slippage per round trip, and <code>$0.05</code> overnight swap per <code>21:00 UTC</code> rollover, requiring <code>30+</code> trades and positive expectancy in 2 of 3 periods.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></span>
+              <h3>Structured Trade Plans (<code>PlanIn</code>)</h3>
+              <p>Saves qualified <code>30m</code> and <code>4h</code> setups via <code>POST /api/plans</code> with entry, stop, three target levels, risk percentage, account size, invalidation level and qualifying expectancy.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M3 10h18"/><path d="m9 15 2 2 4-4"/></svg></span>
+              <h3>R-Multiple Trade Journal</h3>
+              <p>Authenticated <code>/journal</code> workspace and <code>/api/journal/stats</code> endpoints let traders record executions in <code>R</code> multiples with screenshot URLs and compare them against system signals.</p>
+            </div>
+            <div class="feature-tile">
+              <span class="cap-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg></span>
+              <h3>FastAPI Backend, Cron Jobs &amp; PWA</h3>
+              <p>15 OpenAPI 3.1 endpoints including secret-guarded cron jobs (<code>topup</code>, <code>backtest</code>, <code>nightly</code>, <code>backup</code>) paired with a standalone PWA supporting Android, iOS and desktop install.</p>
+            </div>
+          </div>
+
+          <h2 class="reveal">What this project shows</h2>
+          <ul class="check-list reveal">
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span><strong>Decoupled full-stack architecture:</strong> Next.js App Router PWA frontend cleanly separated from a Pydantic-validated FastAPI backend and database on Vercel.</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span><strong>Honest quantitative engineering:</strong> Eliminates look-ahead bias, accounts for real trading friction (spread, slippage, rollover swap), and refuses to show win rates without sample sizes and date ranges.</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span><strong>Production API &amp; job design:</strong> Bearer token auth for user endpoints, <code>x-cron-secret</code> protection for scheduled ingestion/backtests, health checks (<code>/health</code>), and auto-generated Swagger docs (<code>/docs</code>).</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span><strong>Installable PWA experience:</strong> Offline reading support for loaded data plus platform-specific install guidance and <code>4h</code> / <code>1D</code> chart launcher shortcuts.</span></li>
+          </ul>
+
+          <h2 class="reveal">Screenshots</h2>
+          <div class="gallery">
+            <figure class="reveal">
+              <button type="button" data-lightbox="assets/img/work/gold-mentor-2.png" data-caption="Settings, PWA installation guide, saved plans and the 6-point methodology &amp; cost-model rules" aria-label="Enlarge: Settings and methodology rules"><div class="frame "><div class="frame-bar"><span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-url">gold-mentor.vercel.app/settings</span></div><div class="frame-img"><img src="assets/img/work/gold-mentor-2.png" alt="Gold Mentor — Settings page showing PWA install instructions, saved plans and methodology rules" width="1024" height="640" loading="lazy" decoding="async"></div></div></button>
+              <figcaption>Settings, PWA install guide &amp; transparent rule-qualification methodology</figcaption>
+            </figure>
+            <figure class="reveal">
+              <button type="button" data-lightbox="assets/img/work/gold-mentor-3.png" data-caption="Gold Mentor API — FastAPI OpenAPI 3.1 Swagger docs on gold-mentor-api.vercel.app/docs" aria-label="Enlarge: Gold Mentor FastAPI Swagger docs"><div class="frame "><div class="frame-bar"><span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-url">gold-mentor-api.vercel.app/docs</span></div><div class="frame-img"><img src="assets/img/work/gold-mentor-3.png" alt="Gold Mentor API — FastAPI OpenAPI 3.1 Swagger UI endpoints list" width="1024" height="640" loading="lazy" decoding="async"></div></div></button>
+              <figcaption>Live FastAPI OpenAPI 3.1 documentation covering bars, analysis, plans &amp; journal</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <aside class="aside">
+            <div class="aside-card">
+              <h3>At a glance</h3>
+              <dl>
+                <div><dt>Category</dt><dd>FinTech &amp; Trading Analytics</dd></div>
+                <div><dt>Instrument</dt><dd>XAU/USD (Gold, via GC=F bars)</dd></div>
+                <div><dt>Frontend</dt><dd>Next.js, React, Tailwind CSS, PWA</dd></div>
+                <div><dt>Backend API</dt><dd>FastAPI (Python), OpenAPI 3.1, HTTPBearer</dd></div>
+                <div><dt>Built with</dt><dd><div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Tailwind CSS</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">PWA</span><span class="tag">Vercel</span></div></dd></div>
+              </dl>
+            </div>
+            <div class="aside-card is-demo">
+              <h3>Try the app &amp; API</h3>
+              <a class="btn btn-primary" href="https://gold-mentor.vercel.app" target="_blank" rel="noopener" style="margin-top:0">Open live app <svg class="icon icon-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              <a class="btn btn-ghost" href="https://gold-mentor-api.vercel.app/docs" target="_blank" rel="noopener">Explore API docs <svg class="icon icon-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              <p class="fine">The landing page, <code>/settings</code> methodology, and live FastAPI Swagger docs (<code>gold-mentor-api.vercel.app/docs</code>) are open to inspect; charts, trade plans and the R-multiple journal are protected behind Google sign-in.</p>
+            </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-tight" style="padding-top:0">
+      <div class="container">
+        <a class="next-project reveal" href="portfolio-details-crypto-tracker.html">
+          <div><span>Next project</span><strong>CryptoTracker — Live cryptocurrency &amp; metals terminal</strong></div>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <section class="footer-cta">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta-inner">
+            <div>
+              <span class="eyebrow">Open to work</span>
+              <h2>Hiring an intern, or need a site that runs your business?</h2>
+              <p>I&rsquo;m available for internships, entry-level roles and freelance projects. Tell me what you&rsquo;re building &mdash; I reply within 24&ndash;48 hours.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-lg" href="mailto:varindersinghofficial338@gmail.com?subject=Hello%20Varinder"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> Email me</a>
+              <a class="btn btn-ghost btn-lg" href="assets/Varinder-Singh-Resume.pdf" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg> Resume</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Varinder Singh &middot; Designed and hand-coded in HTML, CSS &amp; JavaScript.</span>
+        <div class="footer-links">
+          <a href="portfolio.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+          <span class="footer-social">
+            <a class="icon-btn" href="https://github.com/VarinderSingh68" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            <a class="icon-btn" href="mailto:varindersinghofficial338@gmail.com?subject=Hello%20Varinder" aria-label="Email Varinder"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
